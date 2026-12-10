@@ -107,6 +107,13 @@ export default function ProjectClient({ project }: { project?: Project }) {
             <>
               <h3 className="mb-2 text-xl font-semibold text-cyan-400">Project Highlights</h3>
               <p className="mb-4 leading-relaxed">{project.specialMentions}</p>
+              {project.specialMentionsImage && (
+                <img
+                  src={project.specialMentionsImage}
+                  alt={`${project.title} team`}
+                  className="mb-6 w-full rounded-lg md:w-2/5"
+                />
+              )}
             </>
           )}
           {project.liveLink && (

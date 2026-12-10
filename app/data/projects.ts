@@ -23,6 +23,7 @@ export interface Project {
   videoLink?: string
   liveLink?: string
   liveLinkLabel?: string
+  specialMentionsImage?: string
 }
 
 export const projects: Project[] = [
@@ -35,7 +36,7 @@ export const projects: Project[] = [
     image: "/images/amj26-projected.jpg",
     additionalImages: ["/images/amj26-uimobile.jpg", "/images/amj26-stage.png"],
     role: "Experience Designer & Full-Stack Developer",
-    subRoles: ["HTML5 Canvas", "Pixel Art", "Real-time Sync", "Mobile Web", "Community Design"],
+    subRoles: ["Experience Design", "Pixel Art", "Mobile Web", "Community Design"],
     description:
       "A phone-to-projection experience that turned every guest at Marsiling's Arts & Music Jam into an 8-bit character dancing on a live digital stage, then kept the night online as a memory archive.",
     sector: "Interactive Event Experience",
@@ -51,12 +52,12 @@ export const projects: Project[] = [
       {
         title: "Community Apparel",
         description:
-          "Before the event, a Costume Call form let contributors draw hairstyles, tops, bottoms and accessories on a 12 x 21 pixel grid. Selected pieces were imported into the experience and credited by @handle on phones and on the big screen.",
+          "Before the event, a Costume Call form let contributors draw their own pixel hairstyles, tops, bottoms and accessories. Selected pieces were imported into the experience and credited by @handle on phones and on the big screen.",
       },
       {
         title: "Pixel Stage",
         description:
-          "Built the stage as a full-screen HTML5 Canvas with pixel-perfect scaling under the event banner. Characters are layered from body, bottoms, top, hair and accessory, and dance in four poses synced to a 124 BPM beat.",
+          "Designed a pixel-art stage under the event banner, where every character is dressed in layers of hair, top, bottoms and accessories and dances to the beat with the rest of the crowd.",
       },
       {
         title: "Crew Moderation",
@@ -73,7 +74,8 @@ export const projects: Project[] = [
       "Over 100 guests joined the crowd on the night. After the event, the same site stayed online as Rewind @ Arts & Music Jam, so guests can revisit the crowd, their characters and the memories they shared.",
     link: "https://cneakyinks.github.io/amj26-live/#stage",
     specialMentions:
-      "Thank you to Marsiling and 908A Woodlands Square for hosting the launch of this experience, and to the 100+ guests who joined the stage on Sat 21 Nov 2026.",
+      "Thank you to Marsiling, our team, and 908A Woodlands Square for hosting the launch of this experience, and to the 100+ guests who joined the stage on Sat 21 Nov 2026.",
+    specialMentionsImage: "/images/amj26-team.jpg",
     liveLink: "https://cneakyinks.github.io/amj26-live/#stage",
     liveLinkLabel: "Visit the Digital Stage",
   },

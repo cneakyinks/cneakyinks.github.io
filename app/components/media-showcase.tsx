@@ -24,12 +24,12 @@ export default function MediaShowcase({ items, className }: MediaShowcaseProps) 
   const [isVideoPlaying, setIsVideoPlaying] = useState(false)
 
   const next = () => {
-    setCurrentIndex((prev) => (prev + 1) % Math.min(2, items.length))
+    setCurrentIndex((prev) => (prev + 1) % items.length)
     setIsVideoPlaying(false)
   }
 
   const prev = () => {
-    setCurrentIndex((prev) => (prev - 1 + Math.min(2, items.length)) % Math.min(2, items.length))
+    setCurrentIndex((prev) => (prev - 1 + items.length) % items.length)
     setIsVideoPlaying(false)
   }
 
@@ -104,7 +104,7 @@ export default function MediaShowcase({ items, className }: MediaShowcaseProps) 
 
         {/* Thumbnails */}
         <div className="flex gap-2 overflow-x-auto px-4">
-          {items.slice(0, 2).map((item, index) => (
+          {items.map((item, index) => (
             <button
               key={index}
               onClick={() => setCurrentIndex(index)}

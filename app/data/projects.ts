@@ -21,9 +21,62 @@ export interface Project {
   collaboration?: string
   specialMentions?: string
   videoLink?: string
+  liveLink?: string
+  liveLinkLabel?: string
 }
 
 export const projects: Project[] = [
+  // 2026 Projects
+  {
+    id: 12,
+    title: "Arts & Music Jam Digital Stage",
+    category: "featured",
+    categories: ["interactive", "immersive-experience", "development", "community"],
+    image: "/images/amj26-projected.jpg",
+    additionalImages: ["/images/amj26-uimobile.jpg", "/images/amj26-stage.png"],
+    role: "Experience Designer & Full-Stack Developer",
+    subRoles: ["HTML5 Canvas", "Pixel Art", "Real-time Sync", "Mobile Web", "Community Design"],
+    description:
+      "A phone-to-projection experience that turned every guest at Marsiling's Arts & Music Jam into an 8-bit character dancing on a live digital stage, then kept the night online as a memory archive.",
+    sector: "Interactive Event Experience",
+    year: "2026",
+    challenge:
+      "Let every guest step onto the big screen in a few minutes, straight from their own phone with no app to install, while keeping names, taglines and photos safe for a public display.",
+    process: [
+      {
+        title: "Guest Journey",
+        description:
+          "Guests scan a QR code and build a character in three steps (Look, You, Send): choosing hair, top, bottoms, gear and skin, then adding a name, a tagline and up to 3 photos.",
+      },
+      {
+        title: "Community Apparel",
+        description:
+          "Before the event, a Costume Call form let contributors draw hairstyles, tops, bottoms and accessories on a 12 x 21 pixel grid. Selected pieces were imported into the experience and credited by @handle on phones and on the big screen.",
+      },
+      {
+        title: "Pixel Stage",
+        description:
+          "Built the stage as a full-screen HTML5 Canvas with pixel-perfect scaling under the event banner. Characters are layered from body, bottoms, top, hair and accessory, and dance in four poses synced to a 124 BPM beat.",
+      },
+      {
+        title: "Crew Moderation",
+        description:
+          "Every character is sent to the crew and approved before it launches onto the stage, so only checked content reaches the public screen.",
+      },
+      {
+        title: "Live on the Night",
+        description:
+          "Approved characters dropped into the crowd within seconds, with an arrival spotlight, design credits, floating tagline bubbles and a live fan counter, while the on-screen QR code invited the next guest in.",
+      },
+    ],
+    outcome:
+      "Over 100 guests joined the crowd on the night. After the event, the same site stayed online as Rewind @ Arts & Music Jam, so guests can revisit the crowd, their characters and the memories they shared.",
+    link: "https://cneakyinks.github.io/amj26-live/#stage",
+    specialMentions:
+      "Thank you to Marsiling and 908A Woodlands Square for hosting the launch of this experience, and to the 100+ guests who joined the stage on Sat 21 Nov 2026.",
+    liveLink: "https://cneakyinks.github.io/amj26-live/#stage",
+    liveLinkLabel: "Visit the Digital Stage",
+  },
   // 2025 Projects
   {
     id: 11,
@@ -84,9 +137,6 @@ export const projects: Project[] = [
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/POG1-fvbEEc2QulvTEs4U6cOdqPSTceXMmO.png",
     additionalImages: [
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Info-j7SKcVzXOJ8mcBwd4163KBfd4QNP9c.png",
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/POG2-K0jjhFxnrXprXZBXpQELPgxBVZhvtD.png",
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/POG3-0jSBpxZPxVlXZLxVPxkBXpQELPgxBVZ.png",
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/POG4-K0jjhFxnrXprXZBXpQELPgxBVZhvtD.png",
     ],
     role: "Interactive Experience Designer",
     subRoles: ["UI/UX Design", "Cultural Research", "Interactive Design"],

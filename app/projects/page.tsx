@@ -18,6 +18,7 @@ type Filter = (typeof FILTERS)[number]
 
 // Which group each project belongs to.
 const projectGroups: Record<string, Exclude<Filter, "All">> = {
+  "Arts & Music Jam Digital Stage": "Collaborations",
   ECHO: "Collaborations",
   "Precinct of Good": "Collaborations",
   "Wander's Enigma": "Collaborations",

@@ -109,6 +109,18 @@ export default function ProjectClient({ project }: { project?: Project }) {
               <p className="mb-4 leading-relaxed">{project.specialMentions}</p>
             </>
           )}
+          {project.liveLink && (
+            <div className="mt-4">
+              <a
+                href={project.liveLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="radius-button radius-button--bright"
+              >
+                <span>{project.liveLinkLabel ?? "View Live Site"}</span>
+              </a>
+            </div>
+          )}
           {project.videoLink && (
             <div className="mt-4">
               <a

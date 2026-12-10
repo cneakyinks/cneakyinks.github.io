@@ -9,9 +9,9 @@ import { fadeUp } from "@/lib/animations"
 
 export default function FeaturedProjects() {
   const latestProjects = [
+    projects.find((p) => p.title === "Arts & Music Jam Digital Stage"),
     projects.find((p) => p.title === "Moments of 間"),
     projects.find((p) => p.title === "Precinct of Good"),
-    projects.find((p) => p.title === "Roots to Results"),
   ].filter(Boolean) as Project[]
 
   return (
